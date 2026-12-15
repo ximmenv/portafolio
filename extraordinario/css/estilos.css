@@ -1,0 +1,322 @@
+/* ==========================================
+   ESTILOS GENERALES Y SELECTORES DE ELEMENTO
+   ========================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #FAFAFA;
+    color: #1A1A1A;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    color: #1A1A1A;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #4A4A4A;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+a {
+    color: #1A1A1A;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+a:hover {
+    opacity: 0.7;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ==========================================
+   ENCABEZADO Y NAVEGACIÓN (SELECTORES DE ID)
+   ========================================== */
+#encabezado {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #EAEAEA;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+#logotipo {
+    margin: 0;
+}
+
+#logotipo img {
+    max-height: 45px;
+}
+
+#menu ul {
+    display: flex;
+    gap: 25px;
+}
+
+#menu a {
+    color: #1A1A1A;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+/* ==========================================
+   SECCIONES Y CONTENIDOS (SELECTORES DE ID)
+   ========================================== */
+#portada {
+    width: 100%;
+    background-color: #F4F4F4;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+#imgportada {
+    margin: 0;
+    width: 100%;
+}
+
+#imgportada img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+}
+
+#acercademi, #portafolio {
+    padding: 60px 5%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Alineación minimalista de Foto y Presentación */
+#perfil {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+#imgperfil {
+    flex: 0 0 280px; /* Controla que la foto no sea gigante */
+    margin: 0;
+}
+
+#imgperfil img {
+    width: 100%;
+    border-radius: 6px;
+    object-fit: cover;
+}
+
+#presentacion {
+    flex: 1;
+}
+
+#habilidadesyconocimientos {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+#descarga {
+    margin-top: 40px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    padding: 25px;
+    border-radius: 6px;
+}
+
+#trabajos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+    margin-top: 25px;
+}
+
+#contacto {
+    background-color: #FFFFFF;
+    border-top: 1px solid #EAEAEA;
+    color: #1A1A1A;
+    text-align: center;
+    padding: 50px 5%;
+    margin-top: 40px;
+}
+
+#contacto a {
+    color: #1A1A1A !important;
+    font-weight: 600;
+}
+
+/* ==========================================
+   SELECTORES DE CLASE (.clase)
+   ========================================== */
+.habilidades {
+    background-color: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 6px;
+    padding: 20px 25px;
+    flex: 1;
+    min-width: 220px;
+}
+
+.habilidades li {
+    color: #4A4A4A;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.habilidades li::before {
+    content: "— ";
+    color: #999999;
+}
+
+.tarjeta-trabajo {
+    background-color: #FFFFFF;
+    border: 1px solid #EAEAEA;
+    border-radius: 6px;
+    padding: 15px;
+    text-align: left;
+    transition: transform 0.2s ease;
+}
+
+.tarjeta-trabajo:hover {
+    transform: translateY(-3px);
+}
+
+.tarjeta-trabajo figure {
+    margin: 0 0 12px 0;
+}
+
+.tarjeta-trabajo img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.btn-descarga {
+    display: inline-block;
+    background-color: #1A1A1A;
+    color: #FFFFFF !important;
+    padding: 8px 18px;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.redes-sociales a {
+    color: #1A1A1A;
+}
+
+/* ==========================================
+   ESTILOS PARA PÁGINAS INDIVIDUALES (PRÁCTICA 2)
+   ========================================== */
+.breadcrumbs {
+    background-color: #F2F2F2;
+    border-bottom: 1px solid #EAEAEA;
+    padding: 12px 5%;
+    font-size: 13px;
+    color: #666666;
+}
+
+.breadcrumbs span {
+    color: #1A1A1A;
+    font-weight: 700;
+}
+
+.contenedor-proyecto {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 5%;
+}
+
+.btn-regresar {
+    display: inline-block;
+    background-color: #1A1A1A;
+    color: #FFFFFF !important;
+    padding: 10px 18px;
+    border-radius: 4px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.titulo-proyecto {
+    font-size: 28px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #EAEAEA;
+    padding-bottom: 12px;
+}
+
+.detalle-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+    align-items: start;
+}
+
+.imagen-detalle img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.info-detalle {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 6px;
+    border: 1px solid #EAEAEA;
+}
+
+/* ==========================================
+   ADAPTACIÓN A DISPOSITIVOS MÓVILES (RESPONSIVE)
+   ========================================== */
+@media (max-width: 768px) {
+    #encabezado {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #menu ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #perfil {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #imgperfil {
+        flex: none;
+        width: 220px;
+    }
+}
